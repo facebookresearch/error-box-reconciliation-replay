@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": ".github/workflows/reader.yml",
+      "bytes": 1137,
+      "sha256": "179d668f48e3260a2e32f2f7eb24fd1a904e682530dd5f404cbab1d2727cc835"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "bytes": 3537,
+      "sha256": "b161b3e2ec4712ebf69efc38ef796d2c701a323aac51cf11759d38e9c56c39bd"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1934,
+      "sha256": "d30bfc4c01db40c370cee41055dc7a1f6dba9338edcbd501e3c025f8971d8ff9"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2069,
+      "sha256": "9dd377fedd1d23b572cdeb226774ea4a02fe49db85ccf38127e70e48b5c5154b"
+    },
+    {
+      "path": "observations.json",
+      "bytes": 4480,
+      "sha256": "ce7982664a468fd753c53f6337e2b053b00374e6f581fc5d74eda160eee770a8"
+    },
+    {
+      "path": "reference.json",
+      "bytes": 1676,
+      "sha256": "aecf8f29b18beb0e6040c0038bf56d0ad098ac18ac4b7149d5e8b77b74c6e263"
+    },
+    {
+      "path": "replay.py",
+      "bytes": 8456,
+      "sha256": "59e1ea81328b06b906a210c45d1382f8013785849b1520f0efc6c2b7cbdd6e97"
+    },
+    {
+      "path": "test_replay.py",
+      "bytes": 7435,
+      "sha256": "6630fd5a5c803780a9a285b3274423cb0703065991e20f5edcdb73388cc6a089"
+    }
+  ]
+}
